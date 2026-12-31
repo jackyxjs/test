@@ -12,3 +12,7 @@ cd Python-3.6.1
 ./configure --prefix=/usr/local/python3.6
 make && make install 
 ln -sv /usr/local/python3.6/bin/python3 /usr/bin/python3
+
+
+
+###use vs commit
